@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+  <ModSettings Class="UIRethemed.Saves.UIRethemedSavesSettings">
+    <folders>
+      <li>Default</li>
+      <li>LIF - Start</li>
+    </folders>
+    <folder>LIF - Start</folder>
+    <uniqueSaves>False</uniqueSaves>
+    <eventsOff />
+    <eventsOn />
+    <seenEvents />
+    <openSettings>
+      <li>Window</li>
+      <li>RimSaves</li>
+    </openSettings>
+    <rimSavesAsked>True</rimSavesAsked>
+  </ModSettings>
+</SettingsBlock>

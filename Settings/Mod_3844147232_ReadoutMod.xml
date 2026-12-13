@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+  <ModSettings Class="ResourceReadoutPlus.ReadoutSettings">
+    <mode>Simple</mode>
+    <width>170</width>
+    <showTitle>False</showTitle>
+    <countHiddenInTotals>False</countHiddenInTotals>
+    <newMarks>False</newMarks>
+    <orderGrouped />
+    <orderSimple />
+    <orderCategorized />
+    <groupOf>
+      <keys />
+      <values />
+    </groupOf>
+    <parentOf>
+      <keys />
+      <values />
+    </parentOf>
+    <groupOrder />
+    <customGroups />
+    <groupLabels>
+      <keys />
+      <values />
+    </groupLabels>
+    <groupParents>
+      <keys />
+      <values />
+    </groupParents>
+    <nextGroupId>2</nextGroupId>
+    <hidden />
+    <countAll />
+    <pinned>
+      <li>T:Silver</li>
+      <li>T:WoodLog</li>
+      <li>T:Steel</li>
+      <li>T:ComponentIndustrial</li>
+    </pinned>
+    <minimums>
+      <keys />
+      <values />
+    </minimums>
+    <families>
+      <li>Leathers</li>
+      <li>Wools</li>
+      <li>StoneBlocks</li>
+      <li>Fish</li>
+      <li>EggsFertilized</li>
+      <li>EggsUnfertilized</li>
+    </families>
+    <familiesSet>True</familiesSet>
+    <familiesVersion>2</familiesVersion>
+    <foldedGroups>
+      <li>G:Other</li>
+      <li>G:Ammo</li>
+      <li>G:Textiles</li>
+      <li>G:AnimalProducts</li>
+      <li>G:Meals</li>
+      <li>G:AnimalFeed</li>
+      <li>G:Medicine</li>
+      <li>G:Manufactured</li>
+      <li>G:Waste</li>
+      <li>G:Items</li>
+      <li>G:Food</li>
+    </foldedGroups>
+    <openCategories>
+      <li>C:Manufactured</li>
+      <li>C:PlantFoodRaw</li>
+      <li>C:DavaiCaravanFood</li>
+      <li>C:StoneBlocks</li>
+      <li>C:ResourcesRaw</li>
+    </openCategories>
+    <openFamilies />
+  </ModSettings>
+</SettingsBlock>

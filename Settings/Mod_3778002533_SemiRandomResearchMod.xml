@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+  <ModSettings Class="CM_Semi_Random_Research.SemiRandomResearchSettings">
+    <allowManualReroll>Always</allowManualReroll>
+    <availableProjectCount>7</availableProjectCount>
+    <allowSwitchingResearch>True</allowSwitchingResearch>
+    <equalizeCost>True</equalizeCost>
+    <showResearchRateGraph>False</showResearchRateGraph>
+    <preferredResearchTree>Organized</preferredResearchTree>
+    <settingsVersion>2</settingsVersion>
+    <suppressHandoverMessages>True</suppressHandoverMessages>
+    <adaptiveSize>True</adaptiveSize>
+    <timingsShowCurrentEra>True</timingsShowCurrentEra>
+  </ModSettings>
+</SettingsBlock>

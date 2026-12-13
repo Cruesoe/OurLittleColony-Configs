@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+  <ModSettings Class="UIRethemed.Assign.UIRethemedAssignSettings">
+    <foldedGroups />
+    <foldedKinds />
+    <apparelEras />
+    <foldedDrugGroups />
+    <policyIcons>
+      <keys />
+      <values />
+    </policyIcons>
+    <policyColors>
+      <keys />
+      <values />
+    </policyColors>
+    <helpFolded />
+    <openSettings>
+      <li>Parts</li>
+      <li>Table</li>
+      <li>Window</li>
+    </openSettings>
+  </ModSettings>
+</SettingsBlock>

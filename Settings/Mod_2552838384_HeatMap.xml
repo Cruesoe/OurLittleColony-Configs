@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+  <ModSettings Class="HeatMap.HeatMapSettings">
+    <ShowIndoorsOnly>False</ShowIndoorsOnly>
+    <ShowOutdoorThermometer>False</ShowOutdoorThermometer>
+  </ModSettings>
+</SettingsBlock>

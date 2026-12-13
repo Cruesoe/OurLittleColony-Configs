@@ -1,0 +1,18 @@
+[b]Cruesoe's mod settings preset for the Our Little Colony pack.[/b]
+
+Applies the settings Our Little Colony is played with to the mods in the pack.
+
+[h2]Features[/h2]
+[list]
+[*]Sets preferred settings in the Our Little Colony mods it finds installed, about 75 of them.
+[*]Applies the preset the first time you launch with it, through [b]Auto Mod Config (Continued)[/b], which it requires.
+[*]Later updates merge into your settings without overwriting changes you made yourself.
+[*]To go back to the preset, use [b]Reset to Preset[/b] in Auto Mod Config's mod options.
+[/list]
+
+[h2]Compatibility[/h2]
+Not compatible with Genesis: Configs or Exodus: Configs, since they set the same mods.
+Safe to add to an existing save.
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
