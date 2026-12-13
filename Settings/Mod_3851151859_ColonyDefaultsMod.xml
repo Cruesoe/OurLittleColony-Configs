@@ -229,7 +229,34 @@
     <defaultScheduleSlave IsNull="True" />
     <defaultWorkPriorities IsNull="True" />
     <defaultWorkPrioritiesSlave IsNull="True" />
-    <defaultAssignments IsNull="True" />
+    <defaultAssignments>
+      <hostilityResponse>Flee</hostilityResponse>
+      <medicalCare>Best</medicalCare>
+      <apparelPolicy>Anything</apparelPolicy>
+      <foodPolicy>Lavish</foodPolicy>
+      <drugPolicy>Social drugs</drugPolicy>
+      <readingPolicy>Anything</readingPolicy>
+      <stockThings>
+        <keys>
+          <li>Medicine</li>
+          <li>SEX_Contraceptives</li>
+        </keys>
+        <values>
+          <li>MedicineIndustrial</li>
+          <li>SEX_Contraceptive</li>
+        </values>
+      </stockThings>
+      <stockCounts>
+        <keys>
+          <li>Medicine</li>
+          <li>SEX_Contraceptives</li>
+        </keys>
+        <values>
+          <li>0</li>
+          <li>0</li>
+        </values>
+      </stockCounts>
+    </defaultAssignments>
     <defaultAssignmentsSlave IsNull="True" />
     <defaultAreas IsNull="True" />
     <billDefaults>

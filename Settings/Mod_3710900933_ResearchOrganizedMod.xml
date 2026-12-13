@@ -3,12 +3,13 @@
   <ModSettings Class="ResearchOrganized.ResearchOrganizedSettings">
     <combineAllTabs>True</combineAllTabs>
     <combineIndustrial>True</combineIndustrial>
+    <ignoreEras>True</ignoreEras>
     <separateEras>True</separateEras>
     <crossEraLines>False</crossEraLines>
+    <disableCustomColors>True</disableCustomColors>
     <showTabProjectCounts>True</showTabProjectCounts>
     <writeLayoutLog>True</writeLayoutLog>
-    <fullScreenResearch>True</fullScreenResearch>
     <classicCards>True</classicCards>
-    <fullScreenTreeHeight>1076</fullScreenTreeHeight>
+    <fullScreenTreeHeight>1081</fullScreenTreeHeight>
   </ModSettings>
 </SettingsBlock>

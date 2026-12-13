@@ -607,6 +607,7 @@
         <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFHarbingerSeedsMax</li>
         <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFScenarioHediffTraitorMinTicks</li>
         <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFScenarioHediffTraitorMaxTicks</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFRefractoryDuration</li>
       </keys>
       <values>
         <li>20~40</li>
@@ -1213,6 +1214,7 @@
         <li>1</li>
         <li>120000</li>
         <li>360000</li>
+        <li>300000</li>
       </values>
     </dataDict>
     <PinnedMods />
