@@ -3,7 +3,7 @@
   <ModSettings Class="ColonyDefaults.ColonyDefaultsSettings">
     <storytellerDefaults>
       <storyteller>Cassandra</storyteller>
-      <difficulty>Medium</difficulty>
+      <difficulty>Custom</difficulty>
       <difficultySettings>
         <keys>
           <li>threatScale</li>
@@ -59,7 +59,7 @@
           <li>studyEfficiencyFactor</li>
         </keys>
         <values>
-          <li>0.6</li>
+          <li>0.2</li>
           <li>True</li>
           <li>True</li>
           <li>True</li>
@@ -69,25 +69,25 @@
           <li>False</li>
           <li>False</li>
           <li>True</li>
-          <li>True</li>
-          <li>0.333</li>
-          <li>5</li>
+          <li>False</li>
           <li>0</li>
+          <li>10</li>
+          <li>0</li>
+          <li>1.2</li>
+          <li>1.2</li>
           <li>1</li>
           <li>1</li>
           <li>1</li>
-          <li>1</li>
-          <li>1</li>
-          <li>1.5</li>
+          <li>2.5</li>
+          <li>0.15</li>
           <li>0.5</li>
-          <li>0.75</li>
           <li>1</li>
-          <li>0.75</li>
+          <li>0.1</li>
+          <li>0.25</li>
           <li>0.5</li>
-          <li>0.75</li>
           <li>1</li>
-          <li>1</li>
-          <li>0.75</li>
+          <li>0.9</li>
+          <li>0.25</li>
           <li>1</li>
           <li>1</li>
           <li>1</li>
@@ -100,16 +100,16 @@
           <li>1</li>
           <li>0.4</li>
           <li>1</li>
-          <li>0.5</li>
+          <li>0.75</li>
           <li>3</li>
-          <li>70</li>
+          <li>45</li>
           <li>4</li>
           <li>1</li>
           <li>True</li>
           <li>0.08</li>
           <li>0.3</li>
           <li />
-          <li>1</li>
+          <li>1.2</li>
         </values>
       </difficultySettings>
       <anomalyPlaystyle>Standard</anomalyPlaystyle>
@@ -229,7 +229,34 @@
     <defaultScheduleSlave IsNull="True" />
     <defaultWorkPriorities IsNull="True" />
     <defaultWorkPrioritiesSlave IsNull="True" />
-    <defaultAssignments IsNull="True" />
+    <defaultAssignments>
+      <hostilityResponse>Flee</hostilityResponse>
+      <medicalCare>Best</medicalCare>
+      <apparelPolicy>Anything</apparelPolicy>
+      <foodPolicy>Lavish</foodPolicy>
+      <drugPolicy>Social drugs</drugPolicy>
+      <readingPolicy>Anything</readingPolicy>
+      <stockThings>
+        <keys>
+          <li>Medicine</li>
+          <li>SEX_Contraceptives</li>
+        </keys>
+        <values>
+          <li>MedicineIndustrial</li>
+          <li>SEX_Contraceptive</li>
+        </values>
+      </stockThings>
+      <stockCounts>
+        <keys>
+          <li>Medicine</li>
+          <li>SEX_Contraceptives</li>
+        </keys>
+        <values>
+          <li>0</li>
+          <li>0</li>
+        </values>
+      </stockCounts>
+    </defaultAssignments>
     <defaultAssignmentsSlave IsNull="True" />
     <defaultAreas IsNull="True" />
     <billDefaults>

@@ -9,6 +9,7 @@
     <preferredResearchTree>Organized</preferredResearchTree>
     <settingsVersion>2</settingsVersion>
     <suppressHandoverMessages>True</suppressHandoverMessages>
+    <colorAndGroupByTechLevel>False</colorAndGroupByTechLevel>
     <adaptiveSize>True</adaptiveSize>
     <timingsShowCurrentEra>True</timingsShowCurrentEra>
   </ModSettings>

@@ -8,30 +8,26 @@
     <loadedTypesByFullNameSinceLastSession>
       <keys>
         <li>jobDef</li>
-        <li>CombatExtended.Building_AutoLoaderCE</li>
         <li>QuestNode_UnSet|ns|RimWorld.QuestGen</li>
         <li>JobDriver_RadioTalking</li>
         <li>SymbolResolver_Interior_Gravcore|ns|RimWorld.BaseGen</li>
         <li>CreepjoinerRejectionDef</li>
         <li>Verb_Smokepop</li>
         <li>PatientBedTransfer.JobDriver_TransferPatientToBed, PatientBedTransfer</li>
-        <li>StatPart_Bodysize|ns|RimWorld</li>
         <li>QuestNode_Subscript|ns|RimWorld.QuestGen</li>
       </keys>
       <values>
         <li>Verse.JobDef</li>
-        <li>CombatExtended.Building_AutoloaderCE</li>
         <li>RimWorld.QuestGen.QuestNode_Unset</li>
         <li>RimWorld.JobDriver_Radiotalking</li>
         <li>RimWorld.BaseGen.SymbolResolver_Interior_GravCore</li>
         <li>Verse.CreepJoinerRejectionDef</li>
         <li>RimWorld.Verb_SmokePop</li>
         <li>PatientBedTransfer.JobDriver_TransferPatientToBed</li>
-        <li>RimWorld.StatPart_BodySize</li>
         <li>RimWorld.QuestGen.QuestNode_SubScript</li>
       </values>
     </loadedTypesByFullNameSinceLastSession>
-    <typeCacheAssemblyFingerprint>def56f76116d0530ad650ef305b36953295cc19d8cc06a04d417da08d2599988</typeCacheAssemblyFingerprint>
+    <typeCacheAssemblyFingerprint>f5e71ea2c694c0f38df9128115099a7eb363c3cc02b21f7c3173b3bb7b854b61</typeCacheAssemblyFingerprint>
     <modsInLastSession>
       <li>garethp.modlistconfigurator</li>
       <li>brrainz.harmony</li>
@@ -69,6 +65,7 @@
       <li>mrk.architectmenuoptimizer</li>
       <li>ferny.artaccurategenebank</li>
       <li>rabiosus.autousetechprint</li>
+      <li>snues.autoarm</li>
       <li>cruesoe.autonamebabies</li>
       <li>linnun.autocastspecialistcommands</li>
       <li>defi.autocutblight</li>
@@ -79,6 +76,7 @@
       <li>automatic.bionicicons</li>
       <li>mlie.blockunwantedminutiae</li>
       <li>leo.butcheryscales</li>
+      <li>zylle.childboodbackstories</li>
       <li>zylle.childrensdrawings</li>
       <li>danzinagri.christiandeitynamesfix</li>
       <li>cruesoe.colonisttitles</li>
@@ -97,12 +95,12 @@
       <li>rabiosus.drawfromcenter</li>
       <li>zeracronius.dynamictradeinterface</li>
       <li>gondragon.electricgrid</li>
-      <li>cruesoe.exodusconfigs</li>
       <li>cruesoe.exodustheexile</li>
       <li>cruesoe.favoritecolorpicker</li>
       <li>ferny.featuresgapfix</li>
       <li>kathanon.floatsubmenu</li>
       <li>hawkwood.floorsarealmostworthless</li>
+      <li>mlie.foodpoisoningstackfix</li>
       <li>leoltron.genebankindicators</li>
       <li>m00nl1ght.geologicallandforms</li>
       <li>sicafe.chair.overhaul</li>
@@ -111,8 +109,10 @@
       <li>syrus.heatmap</li>
       <li>aoba.hemogendirect</li>
       <li>iworosiak.holsters</li>
+      <li>ferny.immersiveopening</li>
       <li>koth.infestationsspawnindarkness</li>
       <li>ferny.easycaravanformation</li>
+      <li>lovelydovey.sex.witheuterpe</li>
       <li>timuttie.justleavealready.fork.mitasamodel</li>
       <li>kharshuf.justiceforflagstone</li>
       <li>linnun.keepconverting</li>
@@ -131,6 +131,7 @@
       <li>fauxzyi.noterrainedgefade</li>
       <li>avilmask.nonunopinata</li>
       <li>overheadmeal.patch</li>
+      <li>cruesoe.ourlittlecolonyconfigs</li>
       <li>andromeda.packablecontainers</li>
       <li>llunak.pathfindingavoidance</li>
       <li>segaswolf.pawneditor.fork</li>
@@ -144,6 +145,7 @@
       <li>scherub.planningextended</li>
       <li>usagirei.pocketsand</li>
       <li>erdelf.powerindicators</li>
+      <li>tk421storm.prioritytreatmentressurected</li>
       <li>dawnsglow.qualcolor</li>
       <li>rer.accuracyoverlay</li>
       <li>mastertea.randomplus</li>
@@ -151,9 +153,12 @@
       <li>memegoddess.replacestuff</li>
       <li>cheatereater.rightclickgizmoindicator</li>
       <li>kechna.rimembark</li>
+      <li>paddy.rimblings</li>
+      <li>forti.rimmarket</li>
       <li>memegoddess.runandgun</li>
       <li>saythatagain.1trickpwnyta</li>
       <li>bellodhr.seamlessdoors</li>
+      <li>memegoddess.searchanddestroy</li>
       <li>sensiblebedownership.1trickpwnyta</li>
       <li>bp.showbuildablematerialcount</li>
       <li>spacemoth.showknowntechprints</li>
@@ -164,11 +169,14 @@
       <li>riebi.showfactionrelations</li>
       <li>redmattis.simplehdbodies</li>
       <li>ray1203.simplecamerasetting</li>
+      <li>longman.smallerradiusforanimatreesandshrines</li>
       <li>sarg.smartodyssey</li>
+      <li>sarg.smartspeed</li>
       <li>krelinos.socialexpfromtrade</li>
       <li>coolnether123.spine</li>
       <li>balistafreak.stopdropandroll</li>
       <li>sk.sweetvictory</li>
+      <li>custom.tidystorage</li>
       <li>nachotoast.tradershowxenotype</li>
       <li>tsa.trapgridplacement</li>
       <li>madarauchiha.undraftaftertucking</li>
@@ -182,6 +190,7 @@
       <li>mlie.variousspaceshipchunk</li>
       <li>visibleraidpoints.1trickpwnyta</li>
       <li>shunter.xenogermtraderstock</li>
+      <li>mlie.yayoscaravan</li>
       <li>frozensnowfox.frozensnowfoxtweaks</li>
       <li>lazyfridaystudio.uirethemed.animals</li>
       <li>lazyfridaystudio.uirethemed.architect</li>
@@ -204,46 +213,50 @@
       <li>lazyfridaystudio.uirethemed.wildlife</li>
       <li>lazyfridaystudio.uirethemed.work</li>
       <li>m00nl1ght.geologicallandforms.biometransitions</li>
+      <li>andromeda.busywork</li>
       <li>cruesoe.colonistsummary</li>
       <li>cruesoe.colonyhistory</li>
-      <li>ceteam.combatextended</li>
       <li>cruesoe.everybodygetsoneforked</li>
+      <li>astryl.facialanimationperformancepatch</li>
       <li>coolnether123.factionlens</li>
+      <li>sd.fa.geneticheadsframework</li>
+      <li>homely.pillowtalk.witheuterpe</li>
+      <li>lovelydovey.recreation.witheuterpe</li>
       <li>cedaro.material.submenu</li>
+      <li>andromeda.nicebilltab</li>
       <li>andromeda.nicehands</li>
       <li>etrt.practicalpemmican</li>
       <li>reel.facialanims</li>
       <li>cruesoe.research.organized</li>
       <li>cruesoe.resourcereadoutplus</li>
       <li>cruesoe.ritualcontrol</li>
-      <li>keno.tuckedfurniture</li>
-      <li>snues.autoarm</li>
-      <li>ferny.categoriesdropdowns</li>
-      <li>cruesoe.betterceloadouts</li>
-      <li>cruesoe.colonyalert</li>
-      <li>cruesoe.colonydefaults</li>
-      <li>ceteam.combatextendedarmors</li>
-      <li>ceteam.combatextendedguns</li>
-      <li>ceteam.combatextendedmelee</li>
-      <li>cruesoe.divisionoflabor</li>
-      <li>cruesoe.morenotifications</li>
-      <li>cruesoe.semirandompfork.continued</li>
       <li>meathax.showmeyourtools</li>
-      <li>vanillaexpanded.vtexe.facialanims</li>
-      <li>ferny.betterarchitect</li>
-      <li>andromeda.nicebilltab</li>
-      <li>rosalina.mating.press</li>
-      <li>hicon.nicebilltabexpansion</li>
+      <li>keno.tuckedfurniture</li>
       <li>vanillaexpanded.vtexe</li>
-      <li>exhibitonist.sexwith.euterpe</li>
       <li>cf.anomalyupscaled2x</li>
       <li>cf.odysseyupscaled2x</li>
+      <li>sd.fa.reelsadjustments</li>
+      <li>ferny.categoriesdropdowns</li>
+      <li>ferny.betterarchitect</li>
       <li>el.biotechmechrt</li>
+      <li>ih.clean.textures</li>
+      <li>cruesoe.colonyalert</li>
+      <li>cruesoe.colonydefaults</li>
+      <li>cruesoe.divisionoflabor</li>
+      <li>sd.fa.geneticheadsbiotech</li>
       <li>gerrymon.uvt</li>
+      <li>cruesoe.morenotifications</li>
       <li>tidal.morevanilla.textures</li>
+      <li>hicon.nicebilltabexpansion</li>
+      <li>cruesoe.semirandompfork.continued</li>
+      <li>al9000.tvc</li>
       <li>sirvan.mechanitorretexture</li>
       <li>sirvan.mwretextured</li>
       <li>auntydonna.mechanoidslagchunksretextured</li>
+      <li>vanillaexpanded.vtexe.facialanims</li>
+      <li>sd.fa.vteadjustments</li>
+      <li>ih.clean.textures.soil</li>
+      <li>sd.fa.vte.moreheadshapes</li>
       <li>tied.parkaretex</li>
       <li>stokes.simplehoodcape</li>
       <li>seohyeon.optimizationmeats</li>
