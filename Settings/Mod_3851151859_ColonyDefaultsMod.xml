@@ -1,8 +1,8 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="ColonyDefaults.ColonyDefaultsSettings">
     <storytellerDefaults>
-      <storyteller>Cassandra</storyteller>
+      <storyteller>Phoebe</storyteller>
       <difficulty>Custom</difficulty>
       <difficultySettings>
         <keys>
