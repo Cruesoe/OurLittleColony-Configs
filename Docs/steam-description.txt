@@ -4,7 +4,7 @@ Applies the settings Our Little Colony is played with to the mods in the pack.
 
 [h2]Features[/h2]
 [list]
-[*]Sets preferred settings in the Our Little Colony mods it finds installed, about 65 of them.
+[*]Sets preferred settings in the Our Little Colony mods it finds installed, about 50 of them.
 [*]Applies the preset the first time you launch with it, through [b]Auto Mod Config (Continued)[/b], which it requires.
 [*]Later updates merge into your settings without overwriting changes you made yourself.
 [*]To go back to the preset, use [b]Reset to Preset[/b] in Auto Mod Config's mod options.
