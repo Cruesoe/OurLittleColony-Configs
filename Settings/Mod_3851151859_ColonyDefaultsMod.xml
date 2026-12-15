@@ -261,7 +261,6 @@
     <defaultAreas IsNull="True" />
     <billDefaults>
       <storeMode>DropOnFloor</storeMode>
-      <ingredientSearchRadius>9.52240372</ingredientSearchRadius>
     </billDefaults>
     <billTemplates>
       <li>
