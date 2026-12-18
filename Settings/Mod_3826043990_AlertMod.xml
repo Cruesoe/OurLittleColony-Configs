@@ -1,7 +1,8 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="ColonyAlert.AlertSettings">
     <work>False</work>
+    <apparel>False</apparel>
     <reading>False</reading>
     <borderWidth>40</borderWidth>
     <borderStyle>Glow</borderStyle>

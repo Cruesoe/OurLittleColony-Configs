@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="ResourceReadoutPlus.ReadoutSettings">
     <mode>Simple</mode>
@@ -35,6 +35,7 @@
       <li>T:WoodLog</li>
       <li>T:Steel</li>
       <li>T:ComponentIndustrial</li>
+      <li>T:MealSimple</li>
     </pinned>
     <minimums>
       <keys />
@@ -70,6 +71,8 @@
       <li>C:StoneBlocks</li>
       <li>C:ResourcesRaw</li>
     </openCategories>
-    <openFamilies />
+    <openFamilies>
+      <li>F:Leathers</li>
+    </openFamilies>
   </ModSettings>
 </SettingsBlock>
