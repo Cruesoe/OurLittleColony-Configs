@@ -221,8 +221,8 @@
       <li>Anything</li>
       <li>Anything</li>
       <li>Anything</li>
-      <li>Anything</li>
-      <li>Anything</li>
+      <li>Joy</li>
+      <li>Joy</li>
       <li>Sleep</li>
       <li>Sleep</li>
     </defaultSchedule>
@@ -261,7 +261,6 @@
     <defaultAreas IsNull="True" />
     <billDefaults>
       <storeMode>DropOnFloor</storeMode>
-      <ingredientSearchRadius>9.52240372</ingredientSearchRadius>
     </billDefaults>
     <billTemplates>
       <li>

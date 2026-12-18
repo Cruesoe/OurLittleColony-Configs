@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="CM_Semi_Random_Research.SemiRandomResearchSettings">
     <allowManualReroll>Always</allowManualReroll>
@@ -7,6 +7,7 @@
     <allowSwitchingResearch>True</allowSwitchingResearch>
     <equalizeCost>True</equalizeCost>
     <showResearchRateGraph>False</showResearchRateGraph>
+    <researchTabOwner>Organized</researchTabOwner>
     <preferredResearchTree>Organized</preferredResearchTree>
     <settingsVersion>2</settingsVersion>
     <suppressHandoverMessages>True</suppressHandoverMessages>
