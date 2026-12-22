@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+  <ModSettings Class="HeadgearToggle.HeadgearToggleSettings">
+    <defaultMode>ShownWithHair</defaultMode>
+  </ModSettings>
+</SettingsBlock>
