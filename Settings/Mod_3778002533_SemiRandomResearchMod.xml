@@ -8,7 +8,6 @@
     <allowSwitchingResearch>True</allowSwitchingResearch>
     <equalizeCost>True</equalizeCost>
     <showResearchRateGraph>False</showResearchRateGraph>
-    <researchTabOwner>Organized</researchTabOwner>
     <preferredResearchTree>Organized</preferredResearchTree>
     <settingsVersion>2</settingsVersion>
     <suppressHandoverMessages>True</suppressHandoverMessages>
