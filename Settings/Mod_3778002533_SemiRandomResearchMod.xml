@@ -2,7 +2,8 @@
 <SettingsBlock>
   <ModSettings Class="CM_Semi_Random_Research.SemiRandomResearchSettings">
     <allowManualReroll>Always</allowManualReroll>
-    <availableProjectCount>7</availableProjectCount>
+    <availableProjectCount>6</availableProjectCount>
+    <maxProjectCount>10</maxProjectCount>
     <forceLowestTechLevel>True</forceLowestTechLevel>
     <allowSwitchingResearch>True</allowSwitchingResearch>
     <equalizeCost>True</equalizeCost>
