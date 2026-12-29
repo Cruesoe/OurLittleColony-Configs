@@ -1,7 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="MapPreview.MapPreviewSettings">
-    <PreviewWindowPos>(1378, 177)</PreviewWindowPos>
-    <ToolbarWindowPos>(1378, 432)</ToolbarWindowPos>
+    <EnableMapPreviewInPlay>False</EnableMapPreviewInPlay>
+    <EnableToolbarInPlay>False</EnableToolbarInPlay>
+    <PreviewWindowPos>(974, 85)</PreviewWindowPos>
+    <ToolbarWindowPos>(1378, 69)</ToolbarWindowPos>
   </ModSettings>
 </SettingsBlock>
