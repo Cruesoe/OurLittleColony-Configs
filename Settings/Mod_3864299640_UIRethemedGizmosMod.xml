@@ -1,37 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
-	<ModSettings Class="UIRethemed.Gizmos.UIRethemedGizmosSettings">
-		<singleRow>True</singleRow>
-		<cardHeight>0.850000024</cardHeight>
-		<plainLooks />
-		<hiddenRooms />
-		<folders>
-			<li>
-				<id>Folder_1</id>
-				<noName>True</noName>
-				<keys />
-				<labels />
-				<copies />
-				<copyLabels />
-			</li>
-		</folders>
-		<nextFolder>2</nextFolder>
-		<hiddenKeys />
-		<hiddenLabels />
-		<gizmoOrder />
-		<multiBar>
-			<folders />
-			<hiddenKeys />
-			<hiddenLabels />
-			<gizmoOrder />
-		</multiBar>
-		<hotkeys />
-		<recentKeys>
-			<li>Verse.Command_Action|Dismiss</li>
-		</recentKeys>
-		<openCards>
-			<li>Layout</li>
-			<li>Marks</li>
-		</openCards>
-	</ModSettings>
+  <ModSettings Class="UIRethemed.Gizmos.UIRethemedGizmosSettings">
+    <singleRow>True</singleRow>
+    <cardHeight>0.850000024</cardHeight>
+    <plainLooks />
+    <hiddenRooms />
+    <folders>
+      <li>
+        <id>Folder_1</id>
+        <noName>True</noName>
+        <keys />
+        <labels />
+        <copies />
+        <copyLabels />
+      </li>
+    </folders>
+    <nextFolder>2</nextFolder>
+    <hiddenKeys />
+    <hiddenLabels />
+    <gizmoOrder />
+    <multiBar>
+      <folders />
+      <hiddenKeys />
+      <hiddenLabels />
+      <gizmoOrder />
+    </multiBar>
+    <hotkeys />
+    <recentKeys>
+      <li>Verse.Command_Action|Dismiss</li>
+    </recentKeys>
+    <openCards>
+      <li>Layout</li>
+      <li>Marks</li>
+    </openCards>
+  </ModSettings>
 </SettingsBlock>
