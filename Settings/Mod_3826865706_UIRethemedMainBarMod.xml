@@ -2,6 +2,7 @@
 <SettingsBlock>
   <ModSettings Class="UIRethemed.MainBar.UIRethemedMainBarSettings">
     <groupsOnHover>True</groupsOnHover>
+    <menuOnHover>False</menuOnHover>
     <hoverToEdges>True</hoverToEdges>
     <cornerPanels />
     <barItemsVersion>1</barItemsVersion>
@@ -228,13 +229,5 @@
     <roundedButtons>False</roundedButtons>
     <buttonPadding>2</buttonPadding>
     <fillBar>True</fillBar>
-    <openSettings>
-      <li>Style</li>
-      <li>Readouts</li>
-      <li>Bar</li>
-      <li>Buttons</li>
-    </openSettings>
-    <searchFavourites />
-    <searchFolded />
   </ModSettings>
 </SettingsBlock>
