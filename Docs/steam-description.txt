@@ -1,11 +1,12 @@
 [b]Cruesoe's mod settings preset for the Our Little Colony pack.[/b]
 
-Sets up UI Rethemed's main bar for the Our Little Colony pack, and keeps beds assigned while colonists are away on caravans. Every other setting is left to you.
+Sets up UI Rethemed's main bar for the Our Little Colony pack, keeps beds assigned while colonists are away on caravans, and turns on a set of FrozenSnowFox Tweaks. Every other setting is left to you.
 
 [h2]Features[/h2]
 [list]
 [*]Sets up UI Rethemed's main bar: its buttons, groups and icons.
 [*]Keeps beds assigned while colonists are away on caravans, through Use Bedrolls.
+[*]Turns on these FrozenSnowFox Tweaks: outdoor filth that washes away in rain and fades within 15 days, hay from cut grass, fresh meals eaten before survival meals and pemmican, new storage that allows nothing until you choose, masks worn with hats, neater crop rows, regular traders and visitors with Randy, more materials as quest rewards, less cleaning in the middle of other jobs, and conversion rituals that go well more often.
 [*]Applies the preset the first time you launch with it, through [b]Auto Mod Config (Continued)[/b], which it requires.
 [*]Later updates merge into your settings without overwriting changes you made yourself.
 [*]To go back to the preset, use [b]Reset to Preset[/b] in Auto Mod Config's mod options.
