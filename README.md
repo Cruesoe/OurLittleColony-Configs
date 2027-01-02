@@ -1,6 +1,6 @@
 # Our Little Colony: Configs
 
-Cruesoe's mod settings preset for the Our Little Colony pack. Through Auto Mod Config, it applies preferred settings to the mods in Our Little Colony.
+Cruesoe's mod settings preset for the Our Little Colony pack. Through Auto Mod Config, it sets up UI Rethemed's main bar for the Our Little Colony pack. Every other setting is left to you.
 
 ## Discord
 

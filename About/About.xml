@@ -7,7 +7,7 @@
     <li>1.7</li>
   </supportedVersions>
   <packageId>cruesoe.ourlittlecolonyconfigs</packageId>
-  <description>Cruesoe's mod settings preset for the Our Little Colony pack. Applies preferred settings to the mods in Our Little Colony.</description>
+  <description>Cruesoe's mod settings preset for the Our Little Colony pack. Sets up UI Rethemed's main bar for the Our Little Colony pack. Every other setting is left to you.</description>
   <modDependencies>
     <li>
       <packageId>Garethp.ModlistConfigurator</packageId>
